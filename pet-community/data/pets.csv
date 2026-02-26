@@ -1,0 +1,3 @@
+pet_id,user_id,pet_name,breed,age,pet_photo
+1,1,Hubert,"British Shorthair",1,uploads/pets/d581d7bae2517eca42208fe6f5948e57.jpg
+2,2,TestPet,TestBreed,,uploads/pets/8cc82aebf25c6061679ce978f1bbcbf4.jpg

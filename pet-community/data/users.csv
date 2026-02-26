@@ -1,0 +1,3 @@
+id,username,password_hash,name,email,phone,profile_photo,created_at,updated_at
+1,2501538,$2y$10$vIiZMLh0cloAq9oMd/Lo5OczULJqaVBCXD5UZeV/SL5YAC7/7OI2K,Ignatius,2501538@sit.singaporetech.edu.sg,97824139,uploads/profiles/12e43759339fd63234ce7694d5c7e651.png,2026-02-26T22:26:45+08:00,2026-02-26T23:12:27+08:00
+2,TestUser,$2y$10$LXbH9d/pLi19rBevwk.uc.0w2djMuSqkDO2Nf6an2Ppy5AXxF9GZ.,"Test Full Name",testemail@email.com,12345678,uploads/profiles/832bd99ff5cb9c3ee8fbaf35d034bae0.png,2026-02-26T23:17:48+08:00,2026-02-26T23:17:48+08:00
